@@ -1,0 +1,144 @@
+.body{
+  background-image: url("https://cdn0.techbang.com/system/images/65422/original/5aeaddeebc60c22fbe3a782d3b40a868.png?1321591246");
+  background-size: contain;
+  border: 5px solid #2ece63;
+  opacity: 0.8;
+
+}
+
+.title{
+  width: 50%;
+  height: 400px;
+  background: rgb(221, 221, 16);
+  color: #2d45b8;
+  position: relative;
+  font-weight: bold;
+  transition: 0.8s;
+  border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    width: 60%;
+    height: 450px;
+  }
+
+
+}
+
+.div2{
+  width: 500px;
+  height: 15%;
+  background:rgb(222, 114, 13);
+  position: absolute;
+  top:0px;
+  right:0px;
+  z-index: 5;
+}
+
+.div3{
+  width: 200px;
+  height: 100%;
+  background: #1191dc;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  z-index: 3;
+}
+
+.aboutMe{
+  width: 60%;
+  height: 200px;
+  background: bisque;
+  font-weight: bold;
+  transition: 0.8s;
+  border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    width: 70%;
+    height: 250px;
+  }
+}
+
+.waza{
+  width: 70%;
+   background: #1f5ebe;
+   font-weight: bold;
+   transition: 1s;
+   border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    width: 80%;
+    height: 250px;
+  }
+}
+
+
+.callMe{
+  width: 80%;
+  background: #e49723;
+  font-weight: bold;
+  transition: 1s;
+  border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    width: 85%;
+    height: 250px;
+  }
+}
+
+.sakuhin{
+  width: 90%;
+  background: #2ece63;
+  font-weight: bold;
+  transition: 1s;
+  border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    width: 95%;
+    height: 250px;
+  }
+}
+
+.talkMe{
+  background: #b51fe7;
+  font-weight: bold;
+  transition: 1s;
+  border-radius: 5%;
+  &:hover{
+    background-color: rgba(254, 250, 0, 0.945);
+    height: 300px;
+  }
+}
+
+.touch{
+  color: #e50808;
+  width: 100px;
+  height: 100px;
+  background : #f3df05;
+  border-radius: 10%;
+  position:fixed;
+  right: 50px;
+  top: 10px;
+  transition: 0.8s;
+  font-weight: bold;
+  text-align: start;
+  &:hover{
+    background-color: #e50808;
+    width: 150px;
+    height: 150px;
+  }
+  .no{
+    color: #f3df05;
+    font-weight: bold;
+    text-align:center;
+  }
+
+
+
+}
+
+
+
+
+
+
+
